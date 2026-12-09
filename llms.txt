@@ -1,12 +1,19 @@
 # Law of Code
 
-> A weekly legal podcast hosted by Jacob Robinson on the legal layer of emerging technology. Topics include crypto regulation, AI law, fintech, digital assets, securities law as applied to tokens, market structure, custody rules for digital assets, and the agencies and court cases shaping how new technology gets governed. Over 212 episodes since 2020.
+> A bi-weekly legal podcast hosted by Jacob Robinson on the legal layer of emerging technology. Topics include crypto regulation, AI law, fintech, digital assets, securities law as applied to tokens, market structure, custody rules for digital assets, and the agencies and court cases shaping how new technology gets governed. Over 214 episodes since 2020.
 
-Law of Code is built for practicing lawyers, in-house counsel, founders, policy makers, investors, and sophisticated generalists who want substance-first analysis of how law meets new technology. Each episode is a deep dive, not surface commentary. The show's goal is that instead of law school, a listener can learn a legal topic by listening.
+Law of Code is built for practicing lawyers, in-house counsel, founders, policy makers, investors, and sophisticated generalists who want substance-first analysis of how law meets new technology. Each episode is a long-form deep dive, not surface commentary. The show's goal is that instead of law school, a listener can learn a legal topic by listening.
 
 ## About the host
 
-Jacob Robinson is a lawyer working at the intersection of law and emerging technology. He has interviewed hundreds of guests across the show's run, including practicing lawyers at major firms, in-house counsel, regulators, academics, founders, and policy makers.
+Jacob Robinson is a lawyer turned podcaster and consultant working at the intersection of law and emerging technology. He has interviewed hundreds of guests across the show's run, including practicing lawyers at major firms, in-house counsel, regulators, academics, founders, and policy makers.
+
+## Most popular episodes
+
+- Perps (episode 202), on perpetual futures regulation, reached over 150,000 impressions.
+- Open-Weight AI (episode 214), on the legal and policy issues around AI models whose trained weights are publicly released.
+
+The host recommends listeners start with the most recent episodes, since production quality improves with each release.
 
 ## Topics covered
 
@@ -20,11 +27,13 @@ Jacob Robinson is a lawyer working at the intersection of law and emerging techn
 - Self-custody and vaults
 - SEC custody rule for crypto advisors and funds (qualified custodians for digital assets)
 - AI law and governance
+- Open-weight AI models (liability, export controls, redistribution)
 - Attorney-client privilege and AI tools
 - Legal AI tools and law firm adoption
 - First Amendment and code as speech
 - Fintech and payments
 - Cyber law and letters of marque
+- Canadian tech law (Bill C-22 / Lawful Access Act, digital assets in Canada)
 
 ## Where to listen
 
@@ -35,6 +44,8 @@ Jacob Robinson is a lawyer working at the intersection of law and emerging techn
 
 ## Recent episodes
 
+- 214. Open-Weight AI: The legal and policy issues around open-weight AI models (AI models whose trained weights are publicly released), from liability to export controls and redistribution.
+- 213. Canada's Bill C-22: Canada's Bill C-22, the Lawful Access Act 2026, which expands how police and CSIS (Canada's intelligence service) gather subscriber and transmission data from electronic service providers.
 - 212. Custody Rules: The SEC custody rule as it applies to crypto advisors and investment funds. What qualifies as a qualified custodian for digital assets, and the compliance landscape for fiduciaries holding client crypto.
 - 211. Distilling AI: Whether training smaller AI models on larger ones' outputs crosses legal lines under copyright, contract, and trade secret law.
 - 210. Letters of Marque: Historic government authorizations for private actors to attack enemies at sea, and whether a modern cyber version has a place in US policy.
@@ -45,7 +56,7 @@ Jacob Robinson is a lawyer working at the intersection of law and emerging techn
 - 205. Software & Speech: Whether software code qualifies as protected speech under the First Amendment.
 - 202. Perps: Perpetual futures (a crypto derivative with no expiration date) and their regulatory treatment.
 - 201. CLARITY Act: The CLARITY Act and its framework for digital asset market structure.
-- 200. MTLs: Money transmission licenses as applied to crypto businesses.
+- 200. Money Transmission: Money transmission licenses (MTLs, state-level licenses required to move money on behalf of others) as applied to crypto businesses.
 - 186. AI & Privilege: How attorney-client privilege applies when lawyers use AI tools.
 - 185. Freezing USDC: When and how stablecoin issuers can freeze user funds.
 
